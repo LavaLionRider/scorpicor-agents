@@ -1,31 +1,37 @@
 {
   "name": "scorpicor-agents",
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Three focused reference agents with typed tools and reproducible evaluations.",
+  "license": "MIT",
   "type": "module",
-  "imports": {
-    "#*": "./agent/*",
-    "#evals/*": "./evals/*"
-  },
   "scripts": {
     "build": "eve build",
-    "deploy": "eve deploy",
-    "dev": "eve dev",
-    "eval": "eve eval",
+    "dev:design": "eve dev --agent design --no-default-extensions",
+    "dev:research": "eve dev --agent research --no-default-extensions",
+    "dev:support": "eve dev --agent support --no-default-extensions",
+    "eval:design": "eve eval --agent design --strict",
+    "eval:research": "eve eval --agent research --strict",
+    "eval:support": "eve eval --agent support --strict",
+    "test": "node --test tests/*.test.ts",
+    "test:runtime": "node scripts/test-runtime.ts",
+    "check:agents": "node scripts/check-agents.ts",
+    "demo": "node scripts/demo.ts",
     "start": "eve start",
     "typecheck": "tsc"
   },
   "dependencies": {
     "@vercel/connect": "2.9.2",
     "ai": "^7.0.172",
-    "eve": "^1.7.0",
+    "eve": "1.7.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "26.x",
+    "just-bash": "3.6.2",
     "typescript": "7.0.2"
   },
   "engines": {
     "node": "26.x"
   }
-
 }

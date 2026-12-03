@@ -1,0 +1,6 @@
+{
+  "name": "scorpicor-agents-scripted-runtime-tests",
+  "private": true,
+  "type": "module",
+  "dependencies": { "eve": "1.7.0" }
+}

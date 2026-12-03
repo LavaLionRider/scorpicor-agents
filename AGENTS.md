@@ -1,3 +1,16 @@
+# Scorpicor Agents contributor instructions
+
+This is a public, MIT-licensed reference project with three independent root
+agents under `agents/design`, `agents/research` and `agents/support`. Keep private
+Scorpicor platform code, credentials, customer data and session transcripts out.
+Use synthetic inputs. Preserve explicit unknowns and draft-only external actions.
+
+Run `npm run typecheck`, `npm test`, `npm run check:agents` and
+`npm run test:runtime` for relevant code changes. Real-model evaluations require
+separate credentials; never describe scripted fixtures as model-quality evidence.
+Keep the evaluation record honest and preserve checks when changing prompts/tools.
+Do not deploy or add external side effects as part of routine source changes.
+
 # eve Agent App
 
 This project uses the eve framework: an agent is a directory of files under `agent/`, and eve compiles and runs it.

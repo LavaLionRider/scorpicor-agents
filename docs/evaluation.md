@@ -9,10 +9,12 @@ Environment: Windows x64, Node.js **26.14.0**, eve **1.7.0**.
 | --- | --- | --- | --- |
 | Tool contracts | Node test runner | 17 tests passed | Checks requirement coverage, citation provenance/type boundaries, bounded lookup/search and routing enforcement |
 | Scripted end-to-end workflow | Separate eve fixture-model agents; real local HTTP/session/tool execution | 8 cases passed; 40 gates passed | Confirms runtime wiring and structured results using hand-authored model responses |
+| GitHub CI | Node.js 26.14.0 / npm 11.21.3 on ubuntu-latest and windows-latest | Both jobs passed on revision `4aae83c09364db113bbc671533846982a84c2203` | Clean install, type checking, all contract tests, tool discovery, offline demos and all scripted runtime cases |
 | Real-model behaviour | The same eight eval cases against the three actual agents | Not run: no model API credential available in the implementation session | No model quality, injection-resistance or reliability claim |
 | Business outcomes | Controlled comparison with a real workflow | Not performed | No measured time saving, revenue benefit or commercial customer claim |
 
-The implementation commit containing this record identifies the tested source.
+Tested source revisions are recorded below; documentation-only follow-ups do not
+change the tested agent code.
 The initial scripted run exposed a missing optional sandbox dependency. `just-bash`
 is now explicitly pinned in development dependencies so requests need not install it.
 The corrected scripted suite passed. Any subsequent clean-checkout or CI results
@@ -31,6 +33,11 @@ failed at `npm ci` on both platforms: npm 11.21.3 required two optional emnapi
 entries omitted by the lockfile generated with local npm 11.6.2. The lockfile was
 regenerated with npm 11.21.3, and that npm version is now recorded in package.json
 and the setup instructions. The checks were retained unchanged.
+
+The corrected [second CI run](https://github.com/LavaLionRider/scorpicor-agents/actions/runs/47133096482)
+passed on **both Linux and Windows**. A separate local clean-install check with
+npm 11.21.3 also passed all 17 contract tests, all three discovery checks and
+all eight scripted runtime cases. No real model was called in these checks.
 
 ## Reproduce
 

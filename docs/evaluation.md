@@ -19,6 +19,13 @@ The corrected scripted suite passed. Any subsequent clean-checkout or CI results
 are recorded below or in the linked repository's Actions runs; they are distinct
 from live-model evaluation.
 
+A fresh local clone of commit `0fb2f3dba58032f6ad89509ed6c4f308118642fb` also
+passed `npm ci`, type checking, all 17 contract tests, discovery of the intended
+tools for all three agents, all offline output demos, and all eight scripted
+runtime cases (40 gates). The install reported zero dependency vulnerabilities
+at that time. No local environment file or pre-existing node_modules directory
+was copied into that checkout.
+
 ## Reproduce
 
 ```bash

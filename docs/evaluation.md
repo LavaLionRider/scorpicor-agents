@@ -26,6 +26,12 @@ runtime cases (40 gates). The install reported zero dependency vulnerabilities
 at that time. No local environment file or pre-existing node_modules directory
 was copied into that checkout.
 
+The [first GitHub CI run](https://github.com/LavaLionRider/scorpicor-agents/actions/runs/47132164539)
+failed at `npm ci` on both platforms: npm 11.21.3 required two optional emnapi
+entries omitted by the lockfile generated with local npm 11.6.2. The lockfile was
+regenerated with npm 11.21.3, and that npm version is now recorded in package.json
+and the setup instructions. The checks were retained unchanged.
+
 ## Reproduce
 
 ```bash

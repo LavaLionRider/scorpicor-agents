@@ -4,6 +4,7 @@
   "private": true,
   "description": "Three focused reference agents with typed tools and reproducible evaluations.",
   "license": "MIT",
+  "packageManager": "npm@11.21.3",
   "type": "module",
   "scripts": {
     "build": "eve build",

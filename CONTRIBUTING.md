@@ -1,6 +1,6 @@
 # Contributing
 
-Use Node.js 26 and `npm ci`. Keep a change focused on one behaviour or failure mode.
+Use Node.js 26.14.0, npm 11.21.3 and `npm ci`. Keep a change focused on one behaviour or failure mode.
 Use synthetic or explicitly publishable data; never add customer documents, private
 repository content, secrets or model-session transcripts containing personal data.
 

@@ -18,7 +18,8 @@ See the [evaluation record](docs/evaluation.md) for what has actually been teste
 
 ## Try it without credentials
 
-Requires **Node.js 26.x** and npm. The lockfile pins the dependency tree.
+Requires **Node.js 26.x** and **npm 11.21.3** (the npm version shipped with the
+pinned Node.js 26.14.0 release). The lockfile pins the dependency tree.
 
 ```bash
 git clone https://github.com/LavaLionRider/scorpicor-agents.git
